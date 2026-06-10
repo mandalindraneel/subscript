@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Subscript — See the true cost of every subscription</title>
+<meta name="description" content="A private, offline tracker for every subscription and recurring bill. See your true annual cost, surface low-value subscriptions, and never be surprised by a renewal. Your data never leaves the browser.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a0d">
+<meta name="author" content="Indraneel Mandal">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Subscript">
+<meta property="og:title" content="Subscript — See the true cost of every subscription">
+<meta property="og:description" content="A private, offline tracker for every subscription and recurring bill. See your true annual cost, surface zombie subscriptions, and never be surprised by a renewal.">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1200'%20height%3D'630'%20viewBox%3D'0%200%201200%20630'%3E%3Crect%20width%3D'1200'%20height%3D'630'%20fill%3D'%23080a0d'%2F%3E%3Ccircle%20cx%3D'980'%20cy%3D'120'%20r%3D'420'%20fill%3D'%2334e0a0'%20opacity%3D'0.10'%2F%3E%3Ctext%20x%3D'90'%20y%3D'330'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'120'%20fill%3D'%23f4f6f8'%3ESubscript%3C%2Ftext%3E%3Ctext%20x%3D'94'%20y%3D'410'%20font-family%3D'monospace'%20font-size%3D'34'%20fill%3D'%2334e0a0'%3ESee%20the%20true%20cost%20of%20every%20subscription.%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subscript — See the true cost of every subscription">
+<meta name="twitter:description" content="A private, offline tracker for every subscription and recurring bill. Your data never leaves the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'8'%20fill%3D'%230b0e13'%2F%3E%3Cpath%20d%3D'M21%2010.5a6%206%200%201%200%201.6%206.4'%20fill%3D'none'%20stroke%3D'%2334e0a0'%20stroke-width%3D'2.4'%20stroke-linecap%3D'round'%2F%3E%3Cpath%20d%3D'M22%208v3.4h-3.4'%20fill%3D'none'%20stroke%3D'%2334e0a0'%20stroke-width%3D'2.4'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true">
+<span class="glow glow-a"></span>
+<span class="glow glow-b"></span>
+<span class="glow glow-c"></span>
+<span class="grain"></span>
+</div>
+
+<div class="app">
+<aside class="sidebar">
+<div class="brand">
+<span class="brand-mark" aria-hidden="true">
+<svg viewBox="0 0 32 32" width="30" height="30"><path d="M21 10.5a6 6 0 1 0 1.6 6.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M22 8v3.4h-3.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</span>
+<span class="brand-name">Subscript</span>
+</div>
+
+<button class="btn btn-primary side-add" id="addBtnDesktop" type="button">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+<span>Add subscription</span>
+</button>
+
+<nav class="nav" aria-label="Primary">
+<button class="nav-item" data-route="dashboard" type="button">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h7V4H4v9Zm0 7h7v-5H4v5Zm9 0h7v-9h-7v9Zm0-16v5h7V4h-7Z"/></svg>
+<span>Dashboard</span>
+</button>
+<button class="nav-item" data-route="subscriptions" type="button">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="3.5" cy="6" r="1.6"/><circle cx="3.5" cy="12" r="1.6"/><circle cx="3.5" cy="18" r="1.6"/></svg>
+<span>Subscriptions</span>
+</button>
+<button class="nav-item" data-route="calendar" type="button">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M3.5 9.5h17M8 3.2v3.4M16 3.2v3.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+<span>Calendar</span>
+</button>
+<button class="nav-item" data-route="simulator" type="button">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14M5 16h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="9" cy="8" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="15" cy="16" r="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>
+<span>Cancel sim</span>
+</button>
+<button class="nav-item" data-route="settings" type="button">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.1" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 2.6v3M12 18.4v3M21.4 12h-3M5.6 12h-3M18.6 5.4l-2.1 2.1M7.5 16.5l-2.1 2.1M18.6 18.6l-2.1-2.1M7.5 7.5 5.4 5.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+<span>Settings</span>
+</button>
+</nav>
+
+<div class="sidebar-foot">
+<label class="field-inline">
+<span>Display</span>
+<select id="currencySelectDesktop" class="select select-sm" aria-label="Display currency"></select>
+</label>
+<button class="btn btn-ghost side-data" id="menuBtnDesktop" type="button" aria-haspopup="menu" aria-expanded="false">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Backup</span>
+</button>
+</div>
+</aside>
+
+<header class="topbar-mobile">
+<div class="brand">
+<span class="brand-mark" aria-hidden="true">
+<svg viewBox="0 0 32 32" width="26" height="26"><path d="M21 10.5a6 6 0 1 0 1.6 6.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M22 8v3.4h-3.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</span>
+<span class="brand-name">Subscript</span>
+</div>
+<div class="topbar-mobile-actions">
+<select id="currencySelectMobile" class="select select-sm" aria-label="Display currency"></select>
+<button class="icon-btn" id="addBtnMobile" type="button" aria-label="Add subscription">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+</button>
+<button class="icon-btn" id="menuBtnMobile" type="button" aria-label="Backup and data" aria-haspopup="menu" aria-expanded="false">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>
+</button>
+</div>
+</header>
+
+<main class="main" id="main">
+
+<section class="view" data-view="dashboard" aria-label="Dashboard">
+<div class="view-head">
+<div>
+<p class="eyebrow">Overview</p>
+<h1 class="view-title">Your subscriptions</h1>
+</div>
+</div>
+
+<div class="dash-grid">
+<div class="hero card" id="heroCard">
+<div class="hero-top">
+<span class="card-label">Annualized spend</span>
+<span class="pill pill-ghost" id="heroCount">0 active</span>
+</div>
+<div class="hero-figure" id="heroAnnual">—</div>
+<div class="hero-sub" id="heroMonthly">—</div>
+<div class="hero-foot">
+<div class="hero-stat">
+<span class="hero-stat-k">Next 30 days</span>
+<span class="hero-stat-v" id="heroNext30">—</span>
+</div>
+<div class="hero-stat">
+<span class="hero-stat-k">Potential savings / yr</span>
+<span class="hero-stat-v hero-stat-warn" id="heroSavings">—</span>
+</div>
+</div>
+</div>
+
+<div class="stat card" data-route="calendar" role="button" tabindex="0" id="statNext">
+<span class="card-label">Next renewal</span>
+<span class="stat-v" id="statNextDays">—</span>
+<span class="stat-cap" id="statNextName">—</span>
+</div>
+
+<div class="stat card">
+<span class="card-label">Monthly spend</span>
+<span class="stat-v" id="statMonthly">—</span>
+<span class="stat-cap">across all active</span>
+</div>
+
+<div class="stat card" data-route="simulator" role="button" tabindex="0" id="statZombie">
+<span class="card-label">Low-value</span>
+<span class="stat-v" id="statZombieCount">—</span>
+<span class="stat-cap" id="statZombieCap">flagged to review</span>
+</div>
+</div>
+
+<div class="panel-grid">
+<section class="card panel" aria-label="Spend by category">
+<div class="panel-head">
+<h2 class="panel-title">By category</h2>
+<span class="panel-cap" id="catCap">monthly</span>
+</div>
+<div class="donut-wrap">
+<div class="donut-holder" id="donutHolder"></div>
+<ul class="legend" id="catLegend"></ul>
+</div>
+</section>
+
+<section class="card panel" aria-label="Most expensive">
+<div class="panel-head">
+<h2 class="panel-title">Most expensive</h2>
+<span class="panel-cap">per month</span>
+</div>
+<ul class="bars" id="expensiveBars"></ul>
+</section>
+</div>
+
+<section class="card panel" aria-label="Low-value subscriptions" id="zombiePanel">
+<div class="panel-head">
+<h2 class="panel-title">Worth a second look</h2>
+<span class="panel-cap">cost per use</span>
+</div>
+<ul class="value-list" id="valueList"></ul>
+</section>
+
+<section class="card panel" aria-label="Upcoming renewals">
+<div class="panel-head">
+<h2 class="panel-title">Upcoming</h2>
+<button class="link-btn" data-route="calendar" type="button">View calendar</button>
+</div>
+<ul class="upcoming" id="upcomingMini"></ul>
+</section>
+</section>
+
+<section class="view" data-view="subscriptions" aria-label="Subscriptions" hidden>
+<div class="view-head">
+<div>
+<p class="eyebrow">Library</p>
+<h1 class="view-title">All subscriptions</h1>
+</div>
+<button class="btn btn-primary head-add" type="button" id="addBtnList">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+<span>Add</span>
+</button>
+</div>
+
+<div class="toolbar">
+<div class="search">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+<input type="search" id="searchInput" placeholder="Search subscriptions" aria-label="Search subscriptions" autocomplete="off">
+</div>
+<select id="filterCategory" class="select" aria-label="Filter by category"></select>
+<select id="sortBy" class="select" aria-label="Sort by">
+<option value="cost">Highest cost</option>
+<option value="renewal">Next renewal</option>
+<option value="name">Name (A–Z)</option>
+<option value="value">Worst value</option>
+</select>
+</div>
+
+<div class="sub-list" id="subList"></div>
+</section>
+
+<section class="view" data-view="calendar" aria-label="Renewal calendar" hidden>
+<div class="view-head">
+<div>
+<p class="eyebrow">Timeline</p>
+<h1 class="view-title">Renewal calendar</h1>
+</div>
+</div>
+
+<div class="cal-grid">
+<section class="card panel cal-panel" aria-label="Month view">
+<div class="cal-head">
+<button class="icon-btn cal-nav" id="calPrev" type="button" aria-label="Previous month">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m14 7-5 5 5 5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<h2 class="cal-title" id="calTitle">—</h2>
+<button class="icon-btn cal-nav" id="calNext" type="button" aria-label="Next month">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m10 7 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+</div>
+<div class="cal-dow" id="calDow"></div>
+<div class="cal-days" id="calDays"></div>
+</section>
+
+<section class="card panel" aria-label="Renewals in the next 30 days">
+<div class="panel-head">
+<h2 class="panel-title">Next 30 days</h2>
+<span class="panel-cap" id="calListTotal">—</span>
+</div>
+<ul class="upcoming" id="upcomingFull"></ul>
+</section>
+</div>
+</section>
+
+<section class="view" data-view="simulator" aria-label="Cancellation simulator" hidden>
+<div class="view-head">
+<div>
+<p class="eyebrow">What if</p>
+<h1 class="view-title">Cancellation simulator</h1>
+</div>
+</div>
+<p class="lede">Tick the subscriptions you are thinking of dropping. Subscript shows the running savings and what your year looks like without them.</p>
+
+<div class="sim-actions">
+<button class="btn btn-secondary" id="simSelectZombies" type="button">Select all low-value</button>
+<button class="btn btn-ghost" id="simClear" type="button">Clear selection</button>
+</div>
+
+<div class="sim-list" id="simList"></div>
+
+<div class="sim-summary" id="simSummary" aria-live="polite">
+<div class="sim-summary-row">
+<div class="sim-metric">
+<span class="card-label">Selected</span>
+<span class="sim-metric-v" id="simCount">0</span>
+</div>
+<div class="sim-metric">
+<span class="card-label">Monthly saved</span>
+<span class="sim-metric-v" id="simMonthly">—</span>
+</div>
+<div class="sim-metric sim-metric-hero">
+<span class="card-label">Saved per year</span>
+<span class="sim-metric-v sim-hero" id="simAnnual">—</span>
+</div>
+</div>
+<div class="sim-bar" aria-hidden="true">
+<div class="sim-bar-track">
+<span class="sim-bar-keep" id="simBarKeep"></span>
+<span class="sim-bar-cut" id="simBarCut"></span>
+</div>
+<div class="sim-bar-legend">
+<span><i class="dot dot-keep"></i> Stays: <b id="simKeepLabel">—</b></span>
+<span><i class="dot dot-cut"></i> Cut: <b id="simCutLabel">—</b></span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="view" data-view="settings" aria-label="Settings" hidden>
+<div class="view-head">
+<div>
+<p class="eyebrow">Preferences</p>
+<h1 class="view-title">Settings</h1>
+</div>
+</div>
+
+<section class="card panel">
+<div class="panel-head">
+<h2 class="panel-title">Display currency</h2>
+</div>
+<p class="panel-note">Totals across the app are converted into this currency using the fixed rates below.</p>
+<select id="currencySelectSettings" class="select select-wide" aria-label="Display currency"></select>
+</section>
+
+<section class="card panel">
+<div class="panel-head">
+<h2 class="panel-title">Exchange rates</h2>
+<span class="panel-cap">value of 1 unit in USD</span>
+</div>
+<p class="panel-note">These are your own fixed rates — Subscript never calls a live currency API. Edit any rate to match what you use.</p>
+<div class="rates" id="ratesEditor"></div>
+</section>
+
+<section class="card panel">
+<div class="panel-head">
+<h2 class="panel-title">Backup &amp; data</h2>
+</div>
+<p class="panel-note">Everything lives in this browser only. Export a JSON file to back up or move your data, and import it anywhere.</p>
+<div class="data-actions">
+<button class="btn btn-secondary" id="exportBtn" type="button">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Export JSON</span>
+</button>
+<button class="btn btn-secondary" id="importBtn" type="button">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 15V3m0 0 4 4m-4-4-4 4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Import JSON</span>
+</button>
+<button class="btn btn-danger-ghost" id="resetBtn" type="button">
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2-4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M19 4v3.4h-3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span>Reset to defaults</span>
+</button>
+</div>
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+</section>
+
+<section class="card panel about">
+<div class="panel-head">
+<h2 class="panel-title">About</h2>
+</div>
+<p class="panel-note">Subscript is a private, client-side tool. No accounts, no servers, no tracking — open it offline and it still works. Add it to your home screen and it behaves like an app.</p>
+<p class="about-meta">Subscript v1.0 · <span id="aboutCount">0</span> subscriptions stored locally</p>
+<p class="about-copy">© 2026 Indraneel Mandal · All Rights Reserved</p>
+</section>
+</section>
+
+</main>
+
+<nav class="tabbar" aria-label="Primary mobile" id="tabbar"></nav>
+</div>
+
+<div class="modal-root" id="modalRoot" hidden>
+<div class="modal-backdrop" data-close></div>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<header class="modal-head">
+<h2 class="modal-title" id="modalTitle">Add subscription</h2>
+<button class="icon-btn modal-x" id="modalClose" type="button" aria-label="Close">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+</button>
+</header>
+
+<div class="modal-body">
+<div class="quickadd">
+<div class="quickadd-head">
+<span class="card-label">Quick add a known service</span>
+<div class="search search-sm">
+<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m20 20-3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+<input type="search" id="libSearch" placeholder="Search services" aria-label="Search services" autocomplete="off">
+</div>
+</div>
+<div class="lib-chips" id="libChips"></div>
+</div>
+
+<form class="form" id="subForm" novalidate>
+<div class="form-row">
+<label class="field field-grow">
+<span class="field-label">Name</span>
+<input type="text" name="name" id="f-name" required maxlength="60" placeholder="e.g. Netflix" autocomplete="off">
+<span class="field-error" data-err="name"></span>
+</label>
+<label class="field">
+<span class="field-label">Category</span>
+<select name="category" id="f-category"></select>
+</label>
+</div>
+
+<div class="form-row">
+<label class="field">
+<span class="field-label">Amount</span>
+<input type="number" name="amount" id="f-amount" required min="0" step="0.01" inputmode="decimal" placeholder="0.00">
+<span class="field-error" data-err="amount"></span>
+</label>
+<label class="field">
+<span class="field-label">Currency</span>
+<select name="currency" id="f-currency"></select>
+</label>
+<label class="field">
+<span class="field-label">Billing cycle</span>
+<select name="cycle" id="f-cycle">
+<option value="weekly">Weekly</option>
+<option value="monthly" selected>Monthly</option>
+<option value="quarterly">Quarterly</option>
+<option value="yearly">Yearly</option>
+<option value="custom">Custom</option>
+</select>
+</label>
+<label class="field field-custom" id="customDaysField" hidden>
+<span class="field-label">Every (days)</span>
+<input type="number" name="customDays" id="f-customDays" min="1" step="1" inputmode="numeric" placeholder="30">
+<span class="field-error" data-err="customDays"></span>
+</label>
+</div>
+
+<div class="form-row">
+<label class="field">
+<span class="field-label">Start date</span>
+<input type="date" name="startDate" id="f-startDate">
+</label>
+<label class="field">
+<span class="field-label" id="renewalLabel">Next renewal</span>
+<input type="date" name="nextRenewal" id="f-nextRenewal" required>
+<span class="field-error" data-err="nextRenewal"></span>
+</label>
+<label class="field">
+<span class="field-label">Times used / month</span>
+<input type="number" name="usesPerMonth" id="f-uses" min="0" step="1" inputmode="numeric" placeholder="optional">
+</label>
+</div>
+
+<div class="form-row form-row-tight">
+<label class="check">
+<input type="checkbox" name="isTrial" id="f-trial">
+<span class="check-box" aria-hidden="true"></span>
+<span class="check-label">This is a free trial — the date above is when it ends</span>
+</label>
+</div>
+
+<label class="field">
+<span class="field-label">Note <span class="field-opt">optional</span></span>
+<input type="text" name="note" id="f-note" maxlength="120" placeholder="Plan, who it's shared with, why you keep it…" autocomplete="off">
+</label>
+
+<input type="hidden" name="id" id="f-id">
+</form>
+</div>
+
+<footer class="modal-foot">
+<button class="btn btn-danger-ghost modal-delete" id="modalDelete" type="button" hidden>Delete</button>
+<div class="modal-foot-main">
+<button class="btn btn-ghost" id="modalCancel" type="button">Cancel</button>
+<button class="btn btn-primary" id="modalSave" type="submit" form="subForm">Save</button>
+</div>
+</footer>
+</div>
+</div>
+
+<div class="confirm-root" id="confirmRoot" hidden>
+<div class="modal-backdrop" data-confirm-close></div>
+<div class="confirm" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmBody">
+<h2 class="confirm-title" id="confirmTitle">Are you sure?</h2>
+<p class="confirm-body" id="confirmBody"></p>
+<div class="confirm-actions">
+<button class="btn btn-ghost" id="confirmCancel" type="button">Cancel</button>
+<button class="btn btn-danger" id="confirmOk" type="button">Confirm</button>
+</div>
+</div>
+</div>
+
+<div class="popover" id="dataMenu" role="menu" hidden>
+<button class="popover-item" data-action="export" role="menuitem" type="button">
+<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Export JSON
+</button>
+<button class="popover-item" data-action="import" role="menuitem" type="button">
+<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 15V3m0 0 4 4m-4-4-4 4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Import JSON
+</button>
+<div class="popover-sep" role="separator"></div>
+<button class="popover-item popover-danger" data-action="reset" role="menuitem" type="button">
+<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2-4.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M19 4v3.4h-3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+Reset to defaults
+</button>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

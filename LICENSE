@@ -1,0 +1,354 @@
+SUBSCRIPT — PROPRIETARY SOFTWARE LICENSE AGREEMENT
+
+Copyright (c) 2026 Indraneel Mandal. All Rights Reserved.
+
+PLEASE READ THIS PROPRIETARY SOFTWARE LICENSE AGREEMENT (THIS "AGREEMENT")
+CAREFULLY. THIS AGREEMENT IS A LEGALLY BINDING CONTRACT BETWEEN YOU (WHETHER AN
+INDIVIDUAL OR A SINGLE LEGAL ENTITY, "YOU" OR "YOUR") AND INDRANEEL MANDAL (THE
+"AUTHOR", "LICENSOR", "I", "ME", OR "MY"), THE SOLE AND EXCLUSIVE OWNER OF THE
+SOFTWARE KNOWN AS "SUBSCRIPT" (THE "SOFTWARE"). BY ACCESSING, VIEWING, COPYING,
+DOWNLOADING, INSTALLING, EXECUTING, RUNNING, OR OTHERWISE USING THE SOFTWARE OR
+ANY PORTION OF ITS SOURCE CODE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD,
+AND AGREE TO BE BOUND BY ALL OF THE TERMS AND CONDITIONS OF THIS AGREEMENT. IF
+YOU DO NOT AGREE TO THESE TERMS, YOU MUST NOT ACCESS OR USE THE SOFTWARE IN ANY
+MANNER AND MUST IMMEDIATELY DESTROY ALL COPIES IN YOUR POSSESSION OR CONTROL.
+
+
+1. DEFINITIONS
+
+1.1 "Software" means the application titled "Subscript", including without
+limitation its source code, object code, HTML, CSS, JavaScript, design tokens,
+visual design, user interface, layouts, structure, sequence and organization,
+embedded reference data, seed data, icons, text, documentation, and all related
+files distributed by the Author, together with any updates, modifications,
+enhancements, or new versions thereof made available by the Author.
+
+1.2 "Author", "Licensor", or "Copyright Holder" means Indraneel Mandal, the sole
+and exclusive owner of all rights, title, and interest in and to the Software.
+
+1.3 "You" or "Your" means the individual or single legal entity exercising
+permissions granted, or attempting any act governed, by this Agreement.
+
+1.4 "Source Code" means the human-readable form of the Software, including the
+files index.html, styles.css, and script.js, and any accompanying files.
+
+1.5 "Derivative Work" means any work that is based upon, derived from, adapted
+from, or incorporates all or any part of the Software, in any form, including
+translations, ports, abridgements, condensations, modifications, expansions, or
+any other form in which the Software may be recast, transformed, or adapted.
+
+1.6 "Use" means to access, view, load, execute, run, copy, store, reproduce,
+modify, adapt, translate, distribute, publish, display, transmit, or otherwise
+make use of the Software or any part thereof.
+
+1.7 "Repository" means any location, public or private, in which the Source Code
+or any part of the Software is hosted, stored, or made available.
+
+1.8 "Effective Date" means the earliest date on which You first access or
+otherwise Use the Software.
+
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+
+2.1 The Software is licensed, not sold. The Author retains sole and exclusive
+ownership of all right, title, and interest in and to the Software, including
+all intellectual property rights therein, including without limitation all
+copyrights, trade secrets, trademarks, design rights, and all other proprietary
+rights, whether registered or unregistered, and whether now known or hereafter
+recognized in any jurisdiction worldwide.
+
+2.2 The Software is protected by the Copyright Act, 1957 of the Republic of
+India, the Berne Convention for the Protection of Literary and Artistic Works,
+the World Intellectual Property Organization (WIPO) Copyright Treaty, the
+Information Technology Act, 2000, and by other applicable national laws and
+international treaties. Unauthorized reproduction or distribution of the
+Software, or any portion of it, may result in severe civil and criminal
+penalties and will be prosecuted to the maximum extent possible under law.
+
+2.3 ALL RIGHTS NOT EXPRESSLY GRANTED TO YOU IN THIS AGREEMENT ARE RESERVED BY
+THE AUTHOR. No license or other right in the Software is granted to You by
+implication, estoppel, or otherwise, except as expressly set forth herein.
+
+
+3. NO LICENSE GRANTED WITHOUT WRITTEN CONSENT
+
+3.1 Except for the limited permissions expressly stated in Section 4, no part of
+the Software may be copied, reproduced, modified, adapted, translated,
+distributed, published, sublicensed, leased, rented, loaned, sold, assigned, or
+used in any form or by any means, in whole or in part, without the prior express
+written permission of the Author.
+
+3.2 Any Use of the Software beyond the limited permissions of Section 4 requires
+a separate written license agreement signed by the Author. Requests for such a
+license may be directed to the Author using the contact details in Section 16.
+
+
+4. LIMITED PERMISSIONS
+
+4.1 Subject to Your continuous and complete compliance with this Agreement, and
+solely to the extent the Author has made the Source Code visibly available, the
+Author grants You a personal, non-exclusive, non-transferable, non-sublicensable,
+revocable permission to view the publicly available Source Code for the sole
+purposes of personal evaluation, reference, and assessment of the Author's work.
+
+4.2 You may interact with any publicly hosted, running instance of the Software
+that the Author chooses to make available, for Your own personal,
+non-commercial use, in the manner intended by the Author.
+
+4.3 The permissions in this Section 4 do not include and shall not be construed
+to include any right to copy, modify, redistribute, host, deploy, sublicense, or
+create Derivative Works, all of which are expressly prohibited under Section 5.
+
+
+5. RESTRICTIONS AND PROHIBITED CONDUCT
+
+Except as expressly permitted by Section 4 or by separate written agreement with
+the Author, You shall NOT, and shall not permit, enable, assist, or encourage any
+third party to:
+
+5.1 copy, reproduce, duplicate, or replicate the Software or any portion thereof;
+
+5.2 modify, adapt, alter, translate, or create any Derivative Work based upon the
+Software or any portion thereof;
+
+5.3 reverse engineer, decompile, disassemble, or otherwise attempt to derive any
+source materials beyond the form in which they are provided, except to the
+limited extent such restriction is expressly prohibited by applicable law;
+
+5.4 distribute, publish, transmit, sublicense, lease, rent, lend, sell, resell,
+assign, or otherwise transfer or make the Software available to any third party;
+
+5.5 host, deploy, mirror, or otherwise make the Software or any Derivative Work
+available as a hosted, online, or networked service of any kind;
+
+5.6 use the Software, in whole or in part, for any commercial purpose, or to
+build, train, market, or operate any product or service;
+
+5.7 use the Software, in whole or in part, in any academic, educational, or
+evaluative submission, including coursework, assignments, projects, theses,
+dissertations, college or job applications, portfolios, hackathons, competitions,
+scholarships, or examinations, or otherwise represent the Software or any part of
+it as Your own work;
+
+5.8 remove, obscure, alter, or fail to reproduce any copyright notice,
+attribution, proprietary legend, or other notice contained in or displayed by the
+Software;
+
+5.9 use the Software, or any data, content, or output derived from it, to train,
+fine-tune, evaluate, benchmark, condition, ground, index, embed, or otherwise
+develop any artificial intelligence, machine learning, large language, or other
+automated model or system;
+
+5.10 use any robot, spider, scraper, crawler, or other automated means to access,
+copy, or extract the Software or any part of it;
+
+5.11 misrepresent the source, authorship, or ownership of the Software, or claim
+any affiliation with or endorsement by the Author that does not exist;
+
+5.12 use the Software in any manner that is unlawful, infringing, defamatory,
+fraudulent, or otherwise harmful, or that violates the rights of any third party;
+or
+
+5.13 circumvent, disable, or interfere with any security, access-control, or
+attribution feature of the Software.
+
+
+6. CONFIDENTIALITY
+
+6.1 To the extent the Author shares with You any non-public materials relating to
+the Software, including unreleased features, source materials, or design
+documents (collectively, "Confidential Information"), You shall hold such
+Confidential Information in strict confidence, shall not disclose it to any third
+party, and shall use it solely as authorized by the Author.
+
+6.2 The obligations in this Section 6 shall not apply to information that is or
+becomes publicly available through no fault of Yours, or that You are required to
+disclose by law, provided You give the Author prompt prior written notice where
+lawfully permitted.
+
+
+7. FEEDBACK
+
+7.1 If You provide the Author with any suggestions, ideas, improvements, bug
+reports, or other feedback relating to the Software ("Feedback"), You hereby
+assign to the Author all right, title, and interest in and to such Feedback, and
+the Author shall be free to use, disclose, reproduce, and exploit such Feedback
+without restriction or obligation of any kind to You.
+
+
+8. THIRD-PARTY COMPONENTS
+
+8.1 The Software may reference or load certain third-party resources, such as web
+fonts delivered by a content delivery network. Such third-party resources are the
+property of their respective owners and are governed by their own license terms.
+Nothing in this Agreement grants You any rights in such third-party resources, and
+the Author makes no representation or warranty regarding them.
+
+
+9. PRIVACY AND DATA
+
+9.1 The Software is designed to operate entirely within Your web browser. Data You
+enter into the Software is stored locally in Your browser's local storage and is
+not transmitted to the Author or to any server controlled by the Author. The
+Author does not collect, receive, process, or have access to any data You enter
+into the Software.
+
+9.2 You are solely responsible for the data You enter, for creating and securing
+Your own backups via the Software's export feature, and for the security of the
+device and browser on which You run the Software. The Author shall have no
+liability for any loss, corruption, or disclosure of such data.
+
+
+10. TERM AND TERMINATION
+
+10.1 This Agreement is effective as of the Effective Date and shall continue
+until terminated.
+
+10.2 This Agreement and all permissions granted hereunder terminate automatically
+and immediately, without notice, if You breach any term or condition of this
+Agreement. The Author may also terminate this Agreement at any time, for any
+reason or no reason, upon notice to You or by ceasing to make the Software
+available.
+
+10.3 Upon termination, all permissions granted to You shall immediately cease,
+and You shall immediately cease all Use of the Software and destroy all copies of
+the Software in Your possession or control.
+
+10.4 Any provision of this Agreement that by its nature should survive
+termination shall survive, including without limitation Sections 2, 5, 6, 7, 9,
+11, 12, 13, 14, and 15.
+
+
+11. DISCLAIMER OF WARRANTY
+
+11.1 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AND
+NONINFRINGEMENT.
+
+11.2 THE AUTHOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS,
+THAT ITS OPERATION WILL BE UNINTERRUPTED OR ERROR-FREE, THAT ANY DEFECTS WILL BE
+CORRECTED, OR THAT ANY CALCULATION, ESTIMATE, RATE, PROJECTION, OR OUTPUT IT
+PRODUCES IS ACCURATE, COMPLETE, OR SUITABLE FOR ANY PURPOSE.
+
+11.3 THE SOFTWARE IS NOT FINANCIAL, ACCOUNTING, TAX, OR INVESTMENT ADVICE. ANY
+FIGURES, TOTALS, CURRENCY CONVERSIONS, OR PROJECTIONS PRODUCED BY THE SOFTWARE
+ARE FOR PERSONAL INFORMATIONAL PURPOSES ONLY AND RELY ON DATA AND FIXED RATES YOU
+SUPPLY. YOU ARE SOLELY RESPONSIBLE FOR VERIFYING ANY INFORMATION BEFORE RELYING
+ON IT.
+
+
+12. LIMITATION OF LIABILITY
+
+12.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY,
+OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR
+OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT OR
+THE USE OF OR INABILITY TO USE THE SOFTWARE, WHETHER BASED ON CONTRACT, TORT
+(INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, AND WHETHER
+OR NOT THE AUTHOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+12.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR'S TOTAL
+AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE SOFTWARE
+SHALL NOT EXCEED ZERO INDIAN RUPEES (INR 0), REFLECTING THAT THE SOFTWARE IS
+PROVIDED WITHOUT CHARGE.
+
+12.3 THE LIMITATIONS IN THIS SECTION 12 APPLY EVEN IF ANY LIMITED REMEDY IS FOUND
+TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.
+
+
+13. INDEMNIFICATION
+
+13.1 You shall defend, indemnify, and hold harmless the Author from and against
+any and all claims, liabilities, damages, losses, costs, and expenses (including
+reasonable attorneys' fees) arising out of or relating to Your Use of the
+Software or Your breach of this Agreement.
+
+
+14. EQUITABLE RELIEF
+
+14.1 You acknowledge that any breach of Section 5 may cause the Author
+irreparable harm for which monetary damages would be an inadequate remedy.
+Accordingly, the Author shall be entitled to seek injunctive and other equitable
+relief, without the necessity of posting a bond, in addition to any other
+remedies available at law or in equity.
+
+
+15. GENERAL PROVISIONS
+
+15.1 Governing Law. This Agreement shall be governed by and construed in
+accordance with the laws of the Republic of India, without regard to its
+conflict-of-laws principles.
+
+15.2 Jurisdiction. The courts located in Kolkata, West Bengal, India shall have
+exclusive jurisdiction over any dispute arising out of or relating to this
+Agreement or the Software, and You irrevocably consent and submit to the personal
+jurisdiction of such courts.
+
+15.3 Severability. If any provision of this Agreement is held to be invalid or
+unenforceable, that provision shall be modified to the minimum extent necessary
+to make it enforceable, and the remaining provisions shall remain in full force
+and effect.
+
+15.4 No Waiver. No failure or delay by the Author in exercising any right under
+this Agreement shall operate as a waiver of that right, and no single or partial
+exercise of any right shall preclude any further exercise of it.
+
+15.5 Entire Agreement. This Agreement constitutes the entire agreement between
+You and the Author with respect to the Software and supersedes all prior or
+contemporaneous understandings, communications, and agreements, whether written
+or oral, relating to its subject matter.
+
+15.6 Amendment. The Author may modify this Agreement at any time. Your continued
+Use of the Software following any such modification constitutes Your acceptance of
+the modified terms.
+
+15.7 Assignment. You may not assign or transfer this Agreement or any of Your
+rights or obligations hereunder, by operation of law or otherwise, without the
+prior written consent of the Author. Any attempted assignment in violation of
+this provision is null and void. The Author may freely assign this Agreement.
+
+15.8 No Third-Party Beneficiaries. This Agreement is for the sole benefit of You
+and the Author and their permitted successors and assigns, and confers no rights
+on any other person.
+
+15.9 Export Compliance. You shall comply with all applicable export-control and
+sanctions laws and shall not export, re-export, or transfer the Software in
+violation of any such laws.
+
+15.10 Force Majeure. The Author shall not be liable for any failure or delay in
+performance resulting from causes beyond the Author's reasonable control.
+
+15.11 Notices. All notices to the Author shall be in writing and directed to the
+contact details set out in Section 16.
+
+15.12 Headings. Section headings are for convenience of reference only and shall
+not affect the interpretation of this Agreement.
+
+15.13 Language. This Agreement is drafted in the English language, which shall be
+controlling in all respects.
+
+15.14 Interpretation. The words "including" and "include" shall be deemed to be
+followed by "without limitation". This Agreement shall not be construed against
+the Author merely because the Author drafted it.
+
+15.15 Survival. Any provision that by its nature should survive termination of
+this Agreement shall so survive.
+
+
+16. CONTACT
+
+All notices, requests for permission, licensing enquiries, and other
+communications under this Agreement shall be directed in writing to the copyright
+holder:
+
+    Indraneel Mandal
+    Copyright Holder and Licensor of Subscript
+    Kolkata, West Bengal, India
+
+By accessing or using the Software, You acknowledge that this Agreement is the
+complete and exclusive statement of the agreement between You and the Author and
+that it supersedes any proposal or prior agreement, oral or written, and any
+other communications relating to the subject matter of this Agreement.
+
+Copyright (c) 2026 Indraneel Mandal. All Rights Reserved.
